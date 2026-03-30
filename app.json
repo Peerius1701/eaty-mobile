@@ -24,6 +24,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "34eb7024-8a9e-456b-b4ef-358c3defd74a"
+      }
+    },
+    "owner": "peerius"
   }
 }
