@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "eatyapp",
     "name": "eaty-mobile",
     "slug": "eaty-mobile",
     "version": "1.0.0",
@@ -30,6 +31,9 @@
         "projectId": "34eb7024-8a9e-456b-b4ef-358c3defd74a"
       }
     },
-    "owner": "peerius"
+    "owner": "peerius",
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
